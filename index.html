@@ -1,91 +1,554 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sistema de Registro de Clientes</title>
+    <title>INFINITY ROUTES | Caminos Infinitos y Experiencias Únicas</title>
 
-    <!-- Conexión con CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>INFINITY TOURS</h1>
-        <p>Caminos Infinitos y Experiencias Únicas</p>
+    <!-- =========================
+         ENCABEZADO
+    ========================== -->
+
+    <header id="inicio">
+
+        <nav class="navbar">
+
+            <div class="nav-logo">
+                <img src="img/logo.jpeg" alt="Logo Infinity Routes">
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#problema">Problema</a></li>
+                <li><a href="#solucion">Solución</a></li>
+                <li><a href="#funcionamiento">Registro</a></li>
+                <li><a href="#usuarios">Usuarios</a></li>
+                <li><a href="#creditos">Créditos</a></li>
+            </ul>
+
+        </nav>
+
+        <div class="hero">
+
+            <div class="hero-text">
+
+                <p class="subtitulo">
+                    AGENCIA DE VIAJES
+                </p>
+
+                <h1>
+                    INFINITY <span>ROUTES</span>
+                </h1>
+
+                <p class="frase">
+                    Caminos Infinitos y Experiencias Únicas
+                </p>
+
+                <p class="descripcion-hero">
+                    Una solución tecnológica para facilitar el registro
+                    y atención de clientes interesados en destinos turísticos.
+                </p>
+
+                <a href="#funcionamiento" class="btn-principal">
+                    Registrar cliente
+                </a>
+
+            </div>
+
+            <div class="hero-logo">
+
+                <img
+                    src="img/logo.jpeg"
+                    alt="Infinity Routes"
+                >
+
+            </div>
+
+        </div>
+
     </header>
 
-    <main>
 
-        <h2>Registro de Clientes</h2>
+    <!-- =========================
+         PROBLEMA
+    ========================== -->
 
-        <form id="formRegistro">
+    <section id="problema" class="seccion">
 
-            <label for="nombre">Nombre completo *</label>
-            <input type="text" id="nombre" required>
+        <div class="contenedor">
 
-            <label for="telefono">Teléfono *</label>
-            <input type="text" id="telefono" required>
+            <p class="etiqueta">
+                PROBLEMÁTICA
+            </p>
 
-            <label for="correo">Correo electrónico *</label>
-            <input type="email" id="correo" required>
+            <h2>
+                ¿Qué problema buscamos resolver?
+            </h2>
 
-            <label for="destino">Destino turístico *</label>
+            <div class="tarjeta">
 
-            <select id="destino" required>
-                <option value="">Seleccione un destino</option>
-                <option value="Cancún">Cancún</option>
-                <option value="Puerto Vallarta">Puerto Vallarta</option>
-                <option value="Mazatlán">Mazatlán</option>
-                <option value="Zipolite">Zipolite</option>
-            </select>
+                <div class="icono">
+                    📋
+                </div>
 
-            <div class="checkbox-group">
+                <div>
 
-                <label>¿Desea recibir promociones?</label>
+                    <h3>
+                        Registro de información de clientes
+                    </h3>
 
-                <label class="radio">
-                    <input type="radio" name="promociones" value="Sí">
-                    Sí
-                </label>
+                    <p>
+                        Las agencias de viajes necesitan recopilar información
+                        básica de sus clientes para conocer sus preferencias,
+                        destinos de interés y si desean recibir promociones.
+                    </p>
 
-                <label class="radio">
-                    <input type="radio" name="promociones" value="No">
-                    No
-                </label>
+                    <p>
+                        Cuando este proceso se realiza de manera poco organizada,
+                        puede dificultar la consulta de información y la atención
+                        personalizada de los clientes.
+                    </p>
 
-            </div>
-
-            <div class="checkbox-group">
-
-                <label>¿Desea guardar la información?</label>
-
-                <label class="radio">
-                    <input type="radio" name="guardar" value="Sí">
-                    Sí
-                </label>
-
-                <label class="radio">
-                    <input type="radio" name="guardar" value="No">
-                    No
-                </label>
+                </div>
 
             </div>
 
-            <button type="submit">
-                Registrar Cliente
-            </button>
+        </div>
 
-        </form>
+    </section>
 
-        <div id="resultado"></div>
 
-    </main>
+    <!-- =========================
+         SOLUCIÓN
+    ========================== -->
 
-    <!-- Conexión con JavaScript -->
+    <section id="solucion" class="seccion seccion-azul">
+
+        <div class="contenedor">
+
+            <p class="etiqueta">
+                NUESTRA PROPUESTA
+            </p>
+
+            <h2>
+                Una solución tecnológica sencilla
+            </h2>
+
+            <p class="texto-centro">
+                INFINITY ROUTES propone una página web que permite
+                capturar y presentar de manera organizada la información
+                básica de los clientes interesados en servicios turísticos.
+            </p>
+
+            <div class="tarjetas">
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        📝
+                    </div>
+
+                    <h3>
+                        Registro
+                    </h3>
+
+                    <p>
+                        Captura de nombre, teléfono, correo y destino turístico.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        📢
+                    </div>
+
+                    <h3>
+                        Promociones
+                    </h3>
+
+                    <p>
+                        El cliente puede indicar si desea recibir promociones.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        ✅
+                    </div>
+
+                    <h3>
+                        Validación
+                    </h3>
+
+                    <p>
+                        JavaScript verifica que la información necesaria
+                        haya sido capturada.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FUNCIONAMIENTO
+    ========================== -->
+
+    <section id="funcionamiento" class="seccion">
+
+        <div class="contenedor">
+
+            <p class="etiqueta">
+                FUNCIONAMIENTO
+            </p>
+
+            <h2>
+                Registro de Clientes
+            </h2>
+
+            <p class="texto-centro">
+                Completa el siguiente formulario para simular
+                el registro de un cliente de INFINITY ROUTES.
+            </p>
+
+
+            <div class="formulario-contenedor">
+
+                <form id="formRegistro">
+
+                    <div class="campo">
+
+                        <label for="nombre">
+                            Nombre completo *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            placeholder="Ingresa tu nombre completo"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="telefono">
+                            Teléfono *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="telefono"
+                            placeholder="Ingresa tu teléfono"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="correo">
+                            Correo electrónico *
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            placeholder="ejemplo@correo.com"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="destino">
+                            Destino turístico *
+                        </label>
+
+                        <select id="destino">
+
+                            <option value="">
+                                Seleccione un destino
+                            </option>
+
+                            <option value="Cancún">
+                                Cancún
+                            </option>
+
+                            <option value="Puerto Vallarta">
+                                Puerto Vallarta
+                            </option>
+
+                            <option value="Mazatlán">
+                                Mazatlán
+                            </option>
+
+                            <option value="Zipolite">
+                                Zipolite
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="opciones">
+
+                        <p>
+                            ¿Desea recibir promociones?
+                        </p>
+
+                        <label class="radio">
+                            <input
+                                type="radio"
+                                name="promociones"
+                                value="Sí"
+                            >
+                            Sí
+                        </label>
+
+                        <label class="radio">
+                            <input
+                                type="radio"
+                                name="promociones"
+                                value="No"
+                            >
+                            No
+                        </label>
+
+                    </div>
+
+
+                    <div class="opciones">
+
+                        <p>
+                            ¿Desea guardar la información?
+                        </p>
+
+                        <label class="radio">
+                            <input
+                                type="radio"
+                                name="guardar"
+                                value="Sí"
+                            >
+                            Sí
+                        </label>
+
+                        <label class="radio">
+                            <input
+                                type="radio"
+                                name="guardar"
+                                value="No"
+                            >
+                            No
+                        </label>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn-registrar"
+                    >
+                        Registrar Cliente
+                    </button>
+
+                </form>
+
+
+                <div
+                    id="resultado"
+                    class="resultado"
+                >
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         USUARIOS
+    ========================== -->
+
+    <section id="usuarios" class="seccion seccion-clara">
+
+        <div class="contenedor">
+
+            <p class="etiqueta">
+                USUARIOS
+            </p>
+
+            <h2>
+                ¿Quiénes pueden utilizar esta solución?
+            </h2>
+
+
+            <div class="tarjetas">
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        👤
+                    </div>
+
+                    <h3>
+                        Clientes
+                    </h3>
+
+                    <p>
+                        Personas interesadas en conocer destinos
+                        turísticos y recibir información de la agencia.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        🧑‍💼
+                    </div>
+
+                    <h3>
+                        Personal de la agencia
+                    </h3>
+
+                    <p>
+                        Puede utilizar el formulario como una herramienta
+                        inicial para recopilar información de clientes.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta-funcion">
+
+                    <div class="icono-grande">
+                        🌎
+                    </div>
+
+                    <h3>
+                        Agencia de viajes
+                    </h3>
+
+                    <p>
+                        Permite presentar una solución digital relacionada
+                        con el proceso de registro de clientes.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CRÉDITOS
+    ========================== -->
+
+    <section id="creditos" class="seccion creditos">
+
+        <div class="contenedor">
+
+            <p class="etiqueta">
+                CRÉDITOS
+            </p>
+
+            <h2>
+                Proyecto académico
+            </h2>
+
+            <div class="creditos-contenido">
+
+                <p>
+                    <strong>Proyecto:</strong>
+                    INFINITY ROUTES
+                </p>
+
+                <p>
+                    <strong>Asignatura:</strong>
+                    Innovación y Tecnologías de la Información
+                </p>
+
+                <p>
+                    <strong>Parcial:</strong>
+                    Tercer parcial
+                </p>
+
+                <p>
+                    <strong>Alumno:</strong>
+                    Obregón Granados Kenia Jovanna
+                </p>
+
+                <p>
+                    <strong>Tecnologías:</strong>
+                    HTML, CSS, JavaScript y GitHub Pages
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            <img
+                src="img/logo.jpeg"
+                alt="Infinity Routes"
+            >
+        </div>
+
+        <h3>
+            INFINITY ROUTES
+        </h3>
+
+        <p>
+            Caminos Infinitos y Experiencias Únicas
+        </p>
+
+        <p class="copyright">
+            Proyecto académico | Innovación y Tecnologías de la Información
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
     <script src="script.js"></script>
 
 </body>
+
 </html>
