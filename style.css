@@ -1,108 +1,61 @@
 /* =========================================
    INFINITY ROUTES
-   Diseño basado en el logotipo
-   Azul + Naranja
+   STYLE.CSS
 ========================================= */
 
-/* ---------- CONFIGURACIÓN GENERAL ---------- */
-
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    color: #17345c;
+    background: #ffffff;
+    line-height: 1.6;
+}
 
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
     background:
         linear-gradient(
             135deg,
-            #eaf6ff 0%,
-            #ffffff 50%,
-            #fff4e8 100%
+            #061f4a,
+            #0759a5,
+            #008fd5
         );
 
-    min-height: 100vh;
-
-    color: #17345c;
-}
-
-
-/* ---------- ENCABEZADO ---------- */
-
-header {
-    background: linear-gradient(
-        135deg,
-        #082b5c,
-        #0759a5,
-        #008fd5
-    );
-
     color: white;
-
-    text-align: center;
-
-    padding: 25px 20px 30px;
-
-    position: relative;
-
-    overflow: hidden;
-
-    box-shadow:
-        0 5px 20px rgba(0, 45, 90, 0.30);
 }
 
 
-/* Decoración del encabezado */
+/* =========================================
+   NAVBAR
+========================================= */
 
-header::before {
-    content: "✈";
+.navbar {
+    max-width: 1200px;
+    margin: auto;
 
-    position: absolute;
-
-    font-size: 120px;
-
-    right: 5%;
-
-    top: -35px;
-
-    color: rgba(255,255,255,0.08);
-
-    transform: rotate(-10deg);
-}
-
-header::after {
-    content: "∞";
-
-    position: absolute;
-
-    font-size: 180px;
-
-    left: 3%;
-
-    bottom: -70px;
-
-    color: rgba(255,255,255,0.08);
-}
-
-
-/* ---------- LOGO ---------- */
-
-.logo-container {
-    position: relative;
-
-    z-index: 2;
+    padding: 12px 25px;
 
     display: flex;
+    align-items: center;
+    justify-content: space-between;
 
-    justify-content: center;
+    position: relative;
+    z-index: 10;
 }
 
-.logo {
-    width: 145px;
-
-    height: 145px;
+.nav-logo img {
+    width: 70px;
+    height: 70px;
 
     object-fit: contain;
 
@@ -110,318 +63,425 @@ header::after {
 
     border-radius: 50%;
 
-    padding: 8px;
-
-    box-shadow:
-        0 8px 25px rgba(0, 0, 0, 0.25);
-
-    border: 4px solid white;
-
-    transition: transform 0.3s ease;
+    padding: 5px;
 }
 
-.logo:hover {
-    transform: scale(1.05);
+.nav-menu {
+    list-style: none;
+
+    display: flex;
+
+    gap: 25px;
 }
 
+.nav-menu a {
+    color: white;
 
-/* ---------- TEXTO DEL ENCABEZADO ---------- */
-
-.encabezado-texto {
-    position: relative;
-
-    z-index: 2;
-
-    margin-top: 12px;
-}
-
-header h1 {
-    font-size: 38px;
-
-    letter-spacing: 4px;
+    text-decoration: none;
 
     font-weight: bold;
 
-    margin-bottom: 7px;
+    font-size: 14px;
 
-    text-shadow:
-        2px 3px 5px rgba(0,0,0,0.25);
+    transition: 0.3s;
 }
 
-header p {
-    font-size: 16px;
-
-    letter-spacing: 1px;
-
-    color: #ffffff;
+.nav-menu a:hover {
+    color: #ff921f;
 }
 
 
-/* ---------- CONTENEDOR PRINCIPAL ---------- */
+/* =========================================
+   HERO
+========================================= */
 
-main {
-    width: 90%;
+.hero {
+    max-width: 1200px;
 
+    min-height: 520px;
+
+    margin: auto;
+
+    padding: 70px 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+.hero-text {
     max-width: 650px;
+}
 
-    margin: 45px auto;
+.subtitulo {
+    color: #ff921f;
 
-    background: rgba(255,255,255,0.97);
+    font-weight: bold;
 
-    padding: 35px;
+    letter-spacing: 3px;
 
-    border-radius: 22px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 60px;
+
+    line-height: 1.1;
+
+    letter-spacing: 4px;
+}
+
+.hero h1 span {
+    color: #ff921f;
+}
+
+.frase {
+    font-size: 22px;
+
+    margin: 15px 0;
+
+    font-weight: bold;
+}
+
+.descripcion-hero {
+    font-size: 17px;
+
+    max-width: 600px;
+
+    margin-bottom: 30px;
+
+    color: #e8f5ff;
+}
+
+.hero-logo img {
+    width: 330px;
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 30px;
 
     box-shadow:
-        0 15px 40px rgba(15, 67, 110, 0.18);
-
-    border-top: 5px solid #f58220;
-
-    position: relative;
+        0 20px 50px rgba(0,0,0,0.25);
 }
 
 
-/* ---------- TÍTULO ---------- */
+/* =========================================
+   BOTONES
+========================================= */
+
+.btn-principal,
+.btn-registrar {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    background: #ff921f;
+
+    color: white;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-size: 16px;
+}
+
+.btn-principal:hover,
+.btn-registrar:hover {
+    background: #ffad4d;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SECCIONES
+========================================= */
+
+.seccion {
+    padding: 80px 20px;
+}
+
+.seccion-azul {
+    background:
+        linear-gradient(
+            135deg,
+            #f0f8ff,
+            #e2f4ff
+        );
+}
+
+.seccion-clara {
+    background: #f7fafc;
+}
+
+.contenedor {
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+.etiqueta {
+    text-align: center;
+
+    color: #ff921f;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
 
 h2 {
     text-align: center;
 
-    color: #0a4f91;
+    color: #0759a5;
 
-    font-size: 28px;
+    font-size: 35px;
 
-    margin-bottom: 28px;
+    margin-bottom: 25px;
 }
 
-h2::after {
-    content: "";
+.texto-centro {
+    text-align: center;
 
-    display: block;
+    max-width: 800px;
 
-    width: 80px;
-
-    height: 4px;
-
-    margin: 10px auto 0;
-
-    border-radius: 10px;
-
-    background: linear-gradient(
-        90deg,
-        #0759a5,
-        #f58220
-    );
+    margin: 0 auto 40px;
 }
 
 
-/* ---------- ETIQUETAS ---------- */
+/* =========================================
+   TARJETAS
+========================================= */
 
-label {
+.tarjeta {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    gap: 25px;
+
+    align-items: flex-start;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+
+    border-left: 6px solid #ff921f;
+}
+
+.tarjeta h3 {
+    color: #0759a5;
+
+    margin-bottom: 10px;
+}
+
+.icono {
+    font-size: 45px;
+}
+
+.tarjetas {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.tarjeta-funcion {
+    background: white;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+    border-top: 4px solid #0759a5;
+}
+
+.tarjeta-funcion:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12);
+}
+
+.tarjeta-funcion h3 {
+    color: #0759a5;
+
+    margin: 12px 0;
+}
+
+.icono-grande {
+    font-size: 45px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+.formulario-contenedor {
+    max-width: 700px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.10);
+
+    border-top: 5px solid #ff921f;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
     display: block;
-
-    margin-top: 18px;
-
-    margin-bottom: 7px;
 
     font-weight: bold;
 
+    margin-bottom: 7px;
+
     color: #17345c;
 }
 
-
-/* ---------- CAMPOS ---------- */
-
-input[type="text"],
-input[type="email"],
-select {
+.campo input,
+.campo select {
     width: 100%;
 
-    padding: 13px 15px;
+    padding: 13px;
 
-    border: 2px solid #d5e3ef;
+    border: 2px solid #d9e5ef;
 
-    border-radius: 10px;
-
-    background: #fafdff;
-
-    color: #17345c;
+    border-radius: 9px;
 
     font-size: 15px;
 
     outline: none;
 
-    transition: all 0.3s ease;
+    transition: 0.3s;
 }
 
-
-/* Campo seleccionado */
-
-input[type="text"]:focus,
-input[type="email"]:focus,
-select:focus {
-    border-color: #087cc1;
-
-    background: white;
+.campo input:focus,
+.campo select:focus {
+    border-color: #0787cc;
 
     box-shadow:
-        0 0 0 4px rgba(8,124,193,0.12);
+        0 0 0 4px rgba(7,135,204,0.12);
 }
 
+.opciones {
+    background: #f2f8fc;
 
-/* ---------- GRUPOS DE OPCIONES ---------- */
+    padding: 18px;
 
-.checkbox-group {
-    margin-top: 22px;
+    margin-top: 18px;
 
-    padding: 17px;
+    border-radius: 10px;
 
-    background: #f3f9fd;
-
-    border-radius: 12px;
-
-    border-left: 5px solid #087cc1;
+    border-left: 4px solid #0787cc;
 }
 
-.checkbox-group > label:first-child {
-    margin-top: 0;
+.opciones p {
+    font-weight: bold;
 
-    color: #0a4f91;
+    margin-bottom: 8px;
+
+    color: #0759a5;
 }
-
-
-/* ---------- RADIO BUTTONS ---------- */
 
 .radio {
-    display: inline-block;
-
     margin-right: 20px;
-
-    margin-top: 10px;
-
-    font-weight: normal;
-
-    color: #40566d;
 
     cursor: pointer;
 }
 
 .radio input {
-    width: auto;
+    accent-color: #ff921f;
 
     margin-right: 5px;
-
-    accent-color: #f58220;
-
-    cursor: pointer;
 }
 
-
-/* ---------- BOTÓN ---------- */
-
-button {
+.btn-registrar {
     width: 100%;
 
-    margin-top: 28px;
+    margin-top: 25px;
 
-    padding: 15px;
-
-    border: none;
-
-    border-radius: 12px;
-
-    background: linear-gradient(
-        135deg,
-        #0759a5,
-        #008fd5
-    );
-
-    color: white;
-
-    font-size: 17px;
-
-    font-weight: bold;
-
-    cursor: pointer;
-
-    letter-spacing: 0.5px;
-
-    box-shadow:
-        0 7px 18px rgba(7,89,165,0.30);
-
-    transition: all 0.3s ease;
+    background:
+        linear-gradient(
+            135deg,
+            #0759a5,
+            #008fd5
+        );
 }
 
 
-/* Hover del botón */
+/* =========================================
+   RESULTADO
+========================================= */
 
-button:hover {
-    background: linear-gradient(
-        135deg,
-        #f58220,
-        #ff9d42
-    );
-
-    transform: translateY(-3px);
-
-    box-shadow:
-        0 10px 22px rgba(245,130,32,0.30);
-}
-
-
-/* Al hacer clic */
-
-button:active {
-    transform: translateY(0);
-}
-
-
-/* ---------- RESULTADO ---------- */
-
-#resultado {
+.resultado {
     margin-top: 25px;
 
     padding: 20px;
 
     border-radius: 12px;
 
-    background: #f2faff;
-
-    border: 1px solid #c4e4f5;
-
     display: none;
 
-    animation: aparecer 0.4s ease;
+    background: #f0faff;
+
+    border: 1px solid #b9e4f7;
 }
 
-#resultado h3 {
-    color: #0a4f91;
+.resultado h3 {
+    color: #0759a5;
 
     margin-bottom: 15px;
 }
 
-#resultado p {
-    margin: 9px 0;
-}
-
-
-/* ---------- MENSAJE DE ÉXITO ---------- */
-
 .exito {
-    color: #147a3d;
+    color: #16803c;
 
-    background: #e9f8ef;
+    background: #e8f8ee;
 
     padding: 12px;
 
     border-radius: 8px;
-
-    border-left: 4px solid #28a745;
-
-    margin-top: 15px;
 }
-
-
-/* ---------- MENSAJE DE ERROR ---------- */
 
 .error {
     color: #c62828;
@@ -431,60 +491,135 @@ button:active {
     padding: 12px;
 
     border-radius: 8px;
-
-    border-left: 4px solid #e53935;
 }
 
 
-/* ---------- ANIMACIÓN ---------- */
+/* =========================================
+   CRÉDITOS
+========================================= */
 
-@keyframes aparecer {
+.creditos {
+    background:
+        linear-gradient(
+            135deg,
+            #061f4a,
+            #0759a5
+        );
 
-    from {
-        opacity: 0;
+    color: white;
+}
 
-        transform: translateY(12px);
-    }
+.creditos h2 {
+    color: white;
+}
 
-    to {
-        opacity: 1;
+.creditos-contenido {
+    max-width: 600px;
 
-        transform: translateY(0);
-    }
+    margin: auto;
+
+    background: rgba(255,255,255,0.10);
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.creditos-contenido p {
+    margin: 10px 0;
 }
 
 
-/* ---------- RESPONSIVE ---------- */
+/* =========================================
+   FOOTER
+========================================= */
 
-@media (max-width: 700px) {
+footer {
+    background: #041936;
 
-    main {
-        width: 92%;
+    color: white;
 
-        margin: 25px auto;
+    text-align: center;
 
-        padding: 25px;
+    padding: 35px 20px;
+}
+
+.footer-logo img {
+    width: 90px;
+
+    background: white;
+
+    padding: 5px;
+
+    border-radius: 50%;
+
+    margin-bottom: 10px;
+}
+
+footer h3 {
+    color: #ff921f;
+
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.copyright {
+    margin-top: 20px;
+
+    font-size: 13px;
+
+    color: #b8c8d8;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
     }
 
-    .logo {
-        width: 115px;
+    .nav-menu {
+        flex-wrap: wrap;
 
-        height: 115px;
+        justify-content: center;
+
+        gap: 12px;
     }
 
-    header h1 {
-        font-size: 28px;
+    .hero {
+        flex-direction: column;
 
-        letter-spacing: 2px;
+        text-align: center;
+
+        padding-top: 40px;
     }
 
-    header p {
-        font-size: 13px;
+    .hero h1 {
+        font-size: 42px;
     }
 
-    .radio {
-        display: block;
+    .hero-logo img {
+        width: 250px;
+    }
 
-        margin-top: 10px;
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        flex-direction: column;
+
+        text-align: center;
     }
 }
