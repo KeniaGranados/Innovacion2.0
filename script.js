@@ -1,110 +1,197 @@
+/* =========================================
+   INFINITY ROUTES
+   SCRIPT.JS
+========================================= */
+
 document.addEventListener("DOMContentLoaded", function () {
 
-    const formulario = document.getElementById("formRegistro");
-    const resultado = document.getElementById("resultado");
+    const formulario =
+        document.getElementById("formRegistro");
+
+    const resultado =
+        document.getElementById("resultado");
+
 
     formulario.addEventListener("submit", function (event) {
 
-        // Evita que la página se recargue
         event.preventDefault();
 
-        // Obtener información del formulario
-        const nombre = document.getElementById("nombre").value.trim();
-        const telefono = document.getElementById("telefono").value.trim();
-        const correo = document.getElementById("correo").value.trim();
-        const destino = document.getElementById("destino").value;
+
+        // Obtener datos
+
+        const nombre =
+            document.getElementById("nombre").value.trim();
+
+        const telefono =
+            document.getElementById("telefono").value.trim();
+
+        const correo =
+            document.getElementById("correo").value.trim();
+
+        const destino =
+            document.getElementById("destino").value;
+
 
         const promociones =
-            document.querySelector('input[name="promociones"]:checked');
+            document.querySelector(
+                'input[name="promociones"]:checked'
+            );
+
 
         const guardar =
-            document.querySelector('input[name="guardar"]:checked');
+            document.querySelector(
+                'input[name="guardar"]:checked'
+            );
 
-        // Mostrar área de resultado
+
+        // Mostrar resultado
+
         resultado.style.display = "block";
 
-        // Validar nombre
+
+        // ==========================
+        // VALIDACIONES
+        // ==========================
+
+
         if (nombre === "") {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Debe ingresar un nombre.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Debe ingresar su nombre completo.
+                </p>
+            `;
+
             return;
         }
 
-        // Validar teléfono
+
         if (telefono === "") {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Debe ingresar un teléfono.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Debe ingresar su número telefónico.
+                </p>
+            `;
+
             return;
         }
 
-        // Validar correo
+
         if (correo === "") {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Debe ingresar un correo electrónico.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Debe ingresar su correo electrónico.
+                </p>
+            `;
+
             return;
         }
 
-        // Validar destino
+
         if (destino === "") {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Seleccione un destino.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Debe seleccionar un destino turístico.
+                </p>
+            `;
+
             return;
         }
 
-        // Validar promociones
+
         if (!promociones) {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Seleccione una opción de promociones.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Indique si desea recibir promociones.
+                </p>
+            `;
+
             return;
         }
 
-        // Validar guardar
+
         if (!guardar) {
-            resultado.innerHTML =
-                '<p class="error"><strong>Error:</strong> Seleccione si desea guardar la información.</p>';
+
+            resultado.innerHTML = `
+                <p class="error">
+                    ⚠️ Indique si desea guardar la información.
+                </p>
+            `;
+
             return;
         }
 
-        // Si eligió NO guardar
+
+        // ==========================
+        // REGISTRO CANCELADO
+        // ==========================
+
         if (guardar.value === "No") {
 
-            resultado.innerHTML =
-                '<p class="error"><strong>Registro cancelado.</strong></p>';
+            resultado.innerHTML = `
+                <p class="error">
+                    <strong>Registro cancelado.</strong>
+                </p>
+
+                <p>
+                    La información no será guardada.
+                </p>
+            `;
 
             return;
         }
 
-        // Registro exitoso
+
+        // ==========================
+        // REGISTRO EXITOSO
+        // ==========================
+
         resultado.innerHTML = `
-            <h3>--- Información del Cliente ---</h3>
+
+            <h3>
+                ✓ Registro realizado correctamente
+            </h3>
 
             <p>
-                <strong>Nombre:</strong> ${nombre}
+                <strong>Nombre:</strong>
+                ${nombre}
             </p>
 
             <p>
-                <strong>Teléfono:</strong> ${telefono}
+                <strong>Teléfono:</strong>
+                ${telefono}
             </p>
 
             <p>
-                <strong>Correo:</strong> ${correo}
+                <strong>Correo:</strong>
+                ${correo}
             </p>
 
             <p>
-                <strong>Destino:</strong> ${destino}
+                <strong>Destino:</strong>
+                ${destino}
             </p>
 
             <p>
-                <strong>Suscriptor de promociones:</strong>
+                <strong>Promociones:</strong>
                 ${promociones.value}
             </p>
 
             <p class="exito">
-                <strong>✓ Registro realizado correctamente.</strong>
+                ✈️ Gracias por elegir INFINITY ROUTES.
+                Pronto podremos brindarte información
+                sobre tu destino.
             </p>
+
         `;
 
+
         // Limpiar formulario
+
         formulario.reset();
 
     });
