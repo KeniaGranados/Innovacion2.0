@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Registro de Clientes</title>
+
+    <!-- Conexión con CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>INFINITY TOURS</h1>
+        <p>Caminos Infinitos y Experiencias Únicas</p>
+    </header>
+
+    <main>
+
+        <h2>Registro de Clientes</h2>
+
+        <form id="formRegistro">
+
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" required>
+
+            <label for="telefono">Teléfono *</label>
+            <input type="text" id="telefono" required>
+
+            <label for="correo">Correo electrónico *</label>
+            <input type="email" id="correo" required>
+
+            <label for="destino">Destino turístico *</label>
+
+            <select id="destino" required>
+                <option value="">Seleccione un destino</option>
+                <option value="Cancún">Cancún</option>
+                <option value="Puerto Vallarta">Puerto Vallarta</option>
+                <option value="Mazatlán">Mazatlán</option>
+                <option value="Zipolite">Zipolite</option>
+            </select>
+
+            <div class="checkbox-group">
+
+                <label>¿Desea recibir promociones?</label>
+
+                <label class="radio">
+                    <input type="radio" name="promociones" value="Sí">
+                    Sí
+                </label>
+
+                <label class="radio">
+                    <input type="radio" name="promociones" value="No">
+                    No
+                </label>
+
+            </div>
+
+            <div class="checkbox-group">
+
+                <label>¿Desea guardar la información?</label>
+
+                <label class="radio">
+                    <input type="radio" name="guardar" value="Sí">
+                    Sí
+                </label>
+
+                <label class="radio">
+                    <input type="radio" name="guardar" value="No">
+                    No
+                </label>
+
+            </div>
+
+            <button type="submit">
+                Registrar Cliente
+            </button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </main>
+
+    <!-- Conexión con JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
