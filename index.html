@@ -7,33 +7,63 @@
 
     <title>INFINITY ROUTES | Caminos Infinitos y Experiencias Únicas</title>
 
+    <!-- Conexión con CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- =========================
-         ENCABEZADO
-    ========================== -->
+    <!-- =========================================
+         ENCABEZADO Y NAVEGACIÓN
+    ========================================== -->
 
     <header id="inicio">
 
         <nav class="navbar">
 
+            <!-- LOGO -->
             <div class="nav-logo">
-                <img src="img/logo.jpeg" alt="img/logo.jpeg">
+                <img
+                    src="img/logo.jpg"
+                    alt="Logo de Infinity Routes"
+                >
             </div>
 
+            <!-- MENÚ -->
             <ul class="nav-menu">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#problema">Problema</a></li>
-                <li><a href="#solucion">Solución</a></li>
-                <li><a href="#funcionamiento">Registro</a></li>
-                <li><a href="#usuarios">Usuarios</a></li>
-                <li><a href="#creditos">Créditos</a></li>
+
+                <li>
+                    <a href="#inicio">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="#problema">Problema</a>
+                </li>
+
+                <li>
+                    <a href="#solucion">Solución</a>
+                </li>
+
+                <li>
+                    <a href="#funcionamiento">Registro</a>
+                </li>
+
+                <li>
+                    <a href="#usuarios">Usuarios</a>
+                </li>
+
+                <li>
+                    <a href="#creditos">Créditos</a>
+                </li>
+
             </ul>
 
         </nav>
+
+
+        <!-- =========================================
+             SECCIÓN PRINCIPAL
+        ========================================== -->
 
         <div class="hero">
 
@@ -52,21 +82,28 @@
                 </p>
 
                 <p class="descripcion-hero">
-                    Una solución tecnológica para facilitar el registro
-                    y atención de clientes interesados en destinos turísticos.
+                    Una solución tecnológica para facilitar
+                    el registro y atención de clientes
+                    interesados en destinos turísticos.
                 </p>
 
-                <a href="#funcionamiento" class="btn-principal">
+                <a
+                    href="#funcionamiento"
+                    class="btn-principal"
+                >
                     Registrar cliente
                 </a>
 
             </div>
 
+
+            <!-- LOGO PRINCIPAL -->
+
             <div class="hero-logo">
 
                 <img
-                    src="img/logo.jpeg"
-                    alt="Infinity Routes"
+                    src="img/logo.jpg"
+                    alt="Logo de Infinity Routes"
                 >
 
             </div>
@@ -76,9 +113,9 @@
     </header>
 
 
-    <!-- =========================
+    <!-- =========================================
          PROBLEMA
-    ========================== -->
+    ========================================== -->
 
     <section id="problema" class="seccion">
 
@@ -91,6 +128,7 @@
             <h2>
                 ¿Qué problema buscamos resolver?
             </h2>
+
 
             <div class="tarjeta">
 
@@ -105,15 +143,17 @@
                     </h3>
 
                     <p>
-                        Las agencias de viajes necesitan recopilar información
-                        básica de sus clientes para conocer sus preferencias,
-                        destinos de interés y si desean recibir promociones.
+                        Las agencias de viajes necesitan recopilar
+                        información básica de sus clientes para conocer
+                        sus preferencias, destinos de interés y si desean
+                        recibir promociones.
                     </p>
 
                     <p>
-                        Cuando este proceso se realiza de manera poco organizada,
-                        puede dificultar la consulta de información y la atención
-                        personalizada de los clientes.
+                        Cuando este proceso se realiza de manera poco
+                        organizada, puede dificultar la consulta de
+                        información y la atención personalizada de
+                        los clientes.
                     </p>
 
                 </div>
@@ -125,9 +165,9 @@
     </section>
 
 
-    <!-- =========================
+    <!-- =========================================
          SOLUCIÓN
-    ========================== -->
+    ========================================== -->
 
     <section id="solucion" class="seccion seccion-azul">
 
@@ -147,7 +187,11 @@
                 básica de los clientes interesados en servicios turísticos.
             </p>
 
+
             <div class="tarjetas">
+
+
+                <!-- TARJETA 1 -->
 
                 <div class="tarjeta-funcion">
 
@@ -160,11 +204,14 @@
                     </h3>
 
                     <p>
-                        Captura de nombre, teléfono, correo y destino turístico.
+                        Captura de nombre, teléfono, correo
+                        y destino turístico.
                     </p>
 
                 </div>
 
+
+                <!-- TARJETA 2 -->
 
                 <div class="tarjeta-funcion">
 
@@ -177,11 +224,14 @@
                     </h3>
 
                     <p>
-                        El cliente puede indicar si desea recibir promociones.
+                        El cliente puede indicar si desea
+                        recibir promociones.
                     </p>
 
                 </div>
 
+
+                <!-- TARJETA 3 -->
 
                 <div class="tarjeta-funcion">
 
@@ -194,8 +244,8 @@
                     </h3>
 
                     <p>
-                        JavaScript verifica que la información necesaria
-                        haya sido capturada.
+                        JavaScript verifica que la información
+                        necesaria haya sido capturada.
                     </p>
 
                 </div>
@@ -207,11 +257,14 @@
     </section>
 
 
-    <!-- =========================
-         FUNCIONAMIENTO
-    ========================== -->
+    <!-- =========================================
+         FUNCIONAMIENTO / REGISTRO
+    ========================================== -->
 
-    <section id="funcionamiento" class="seccion">
+    <section
+        id="funcionamiento"
+        class="seccion"
+    >
 
         <div class="contenedor">
 
@@ -229,9 +282,14 @@
             </p>
 
 
+            <!-- FORMULARIO -->
+
             <div class="formulario-contenedor">
 
                 <form id="formRegistro">
+
+
+                    <!-- NOMBRE -->
 
                     <div class="campo">
 
@@ -248,6 +306,8 @@
                     </div>
 
 
+                    <!-- TELÉFONO -->
+
                     <div class="campo">
 
                         <label for="telefono">
@@ -263,6 +323,8 @@
                     </div>
 
 
+                    <!-- CORREO -->
+
                     <div class="campo">
 
                         <label for="correo">
@@ -277,6 +339,8 @@
 
                     </div>
 
+
+                    <!-- DESTINO -->
 
                     <div class="campo">
 
@@ -311,6 +375,8 @@
                     </div>
 
 
+                    <!-- PROMOCIONES -->
+
                     <div class="opciones">
 
                         <p>
@@ -318,25 +384,34 @@
                         </p>
 
                         <label class="radio">
+
                             <input
                                 type="radio"
                                 name="promociones"
                                 value="Sí"
                             >
+
                             Sí
+
                         </label>
 
+
                         <label class="radio">
+
                             <input
                                 type="radio"
                                 name="promociones"
                                 value="No"
                             >
+
                             No
+
                         </label>
 
                     </div>
 
+
+                    <!-- GUARDAR INFORMACIÓN -->
 
                     <div class="opciones">
 
@@ -345,25 +420,34 @@
                         </p>
 
                         <label class="radio">
+
                             <input
                                 type="radio"
                                 name="guardar"
                                 value="Sí"
                             >
+
                             Sí
+
                         </label>
 
+
                         <label class="radio">
+
                             <input
                                 type="radio"
                                 name="guardar"
                                 value="No"
                             >
+
                             No
+
                         </label>
 
                     </div>
 
+
+                    <!-- BOTÓN -->
 
                     <button
                         type="submit"
@@ -374,6 +458,8 @@
 
                 </form>
 
+
+                <!-- RESULTADO -->
 
                 <div
                     id="resultado"
@@ -388,11 +474,14 @@
     </section>
 
 
-    <!-- =========================
+    <!-- =========================================
          USUARIOS
-    ========================== -->
+    ========================================== -->
 
-    <section id="usuarios" class="seccion seccion-clara">
+    <section
+        id="usuarios"
+        class="seccion seccion-clara"
+    >
 
         <div class="contenedor">
 
@@ -406,6 +495,9 @@
 
 
             <div class="tarjetas">
+
+
+                <!-- CLIENTES -->
 
                 <div class="tarjeta-funcion">
 
@@ -425,6 +517,8 @@
                 </div>
 
 
+                <!-- PERSONAL -->
+
                 <div class="tarjeta-funcion">
 
                     <div class="icono-grande">
@@ -442,6 +536,8 @@
 
                 </div>
 
+
+                <!-- AGENCIA -->
 
                 <div class="tarjeta-funcion">
 
@@ -467,11 +563,14 @@
     </section>
 
 
-    <!-- =========================
+    <!-- =========================================
          CRÉDITOS
-    ========================== -->
+    ========================================== -->
 
-    <section id="creditos" class="seccion creditos">
+    <section
+        id="creditos"
+        class="seccion creditos"
+    >
 
         <div class="contenedor">
 
@@ -482,6 +581,7 @@
             <h2>
                 Proyecto académico
             </h2>
+
 
             <div class="creditos-contenido">
 
@@ -517,35 +617,43 @@
     </section>
 
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
+    <!-- =========================================
+         PIE DE PÁGINA
+    ========================================== -->
 
     <footer>
 
         <div class="footer-logo">
+
             <img
-                src="img/logo.jpeg"
-                alt="Infinity Routes"
+                src="img/logo.jpg"
+                alt="Logo de Infinity Routes"
             >
+
         </div>
+
 
         <h3>
             INFINITY ROUTES
         </h3>
 
+
         <p>
             Caminos Infinitos y Experiencias Únicas
         </p>
 
+
         <p class="copyright">
-            Proyecto académico | Innovación y Tecnologías de la Información
+            Proyecto académico |
+            Innovación y Tecnologías de la Información
         </p>
 
     </footer>
 
 
-    <!-- JAVASCRIPT -->
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
 
     <script src="script.js"></script>
 
